@@ -1,0 +1,21 @@
+{
+  "key_id": "K35",
+  "generation": 1,
+  "salt": "e8f505cf5fe5c430039fe9141d97401e",
+  "owner_name": "mm",
+  "owner_uid": "2baa72b3-e314-4810-934d-13d8248bfd2d",
+  "base_fp": "c7a0eaf87543",
+  "server_repo": "lixinyu-husn/cloud-open-17",
+  "envelope": "keys/K35-gen1.enc",
+  "cron": "34 */2 * * *",
+  "concurrency_group": "eternal-K35",
+  "triad_group": "T12",
+  "triad_role": "B",
+  "peers": [
+    "K34",
+    "K36",
+    "K49",
+    "K50"
+  ],
+  "credential_status": "active"
+}
